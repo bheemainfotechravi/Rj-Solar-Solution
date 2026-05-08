@@ -17,6 +17,9 @@ export default function Login({ onSuccess, onClose }) {
     }
   };
 
+
+  
+
   return (
     <div className="fixed inset-0 bg-black/50 flex justify-center items-start pt-24 z-50">
       <div className="bg-white w-[90%] max-w-md rounded-2xl shadow-2xl p-6 relative">

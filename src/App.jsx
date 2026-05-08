@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
 
+
 /* ================= PUBLIC PAGES ================= */
 import HomePage from "./pages/HomePage";
 import Blogs from "./pages/Blogs";

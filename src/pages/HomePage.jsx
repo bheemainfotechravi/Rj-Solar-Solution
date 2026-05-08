@@ -9,6 +9,8 @@ import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import BackToTop from "../components/BackToTop";
 import WhyChooseUs from "../components/WhyChooseUs";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 export default function HomePage() {
   const [loading, setLoading] = useState(true);
@@ -42,6 +44,7 @@ export default function HomePage() {
 
       {/* Navbar */}
       <Navbar isSticky={isSticky} />
+       <ToastContainer position="top-right" autoClose={2000} />
 
       {/* Sections */}
       <section id="home">

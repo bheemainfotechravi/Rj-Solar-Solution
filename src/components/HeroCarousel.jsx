@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import solarImg from "../assets/images/solar.jpg";
+import { toast } from "react-toastify";
 import {
   User,
   Mail,
@@ -109,7 +110,7 @@ const SolarLandingPage = () => {
       console.log("Submitting payload:", JSON.stringify(formData, null, 2));
 
       await fetch(
-        "https://script.google.com/macros/s/AKfycbz0mO-2pGU_1hfFCaCZMiCyfqZMBcFioSSTyKdRchxMtA5-c1xo7VXSEu0OkbUwrJw0/exec",
+        "https://script.google.com/macros/s/AKfycbwKKgS6mhWZ7VRJKmRX8V-_Nc-zIhdw7M8ixZsSp9BT4RzDaYQUbZfSPx-rS-MigoHDbw/exec",
         {
           method: "POST",
           mode: "no-cors",
@@ -118,7 +119,7 @@ const SolarLandingPage = () => {
         }
       );
 
-      alert("Success! Our expert will call you soon.");
+    toast.success("Data submitted successfully ✅");
       setFormData({
         name: "",
         email: "",
@@ -130,7 +131,8 @@ const SolarLandingPage = () => {
         installation_type: "",
       });
     } catch (err) {
-      alert(err?.response?.data?.message || err.message || "Something went wrong.");
+   
+        toast.error("Something went wrong ❌")
     } finally {
       setLoading(false);
     }
@@ -186,7 +188,7 @@ const SolarLandingPage = () => {
           <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl blur opacity-20"></div>
 
           <div className="relative bg-white text-slate-900 rounded-2xl p-6 shadow-2xl">
-            <h3 className="text-lg font-bold mb-1">Get Free Quote</h3>
+            <h3 className="text-lg font-bold mb-1">Contact Now</h3>
             <p className="text-gray-500 mb-4 text-xs">
               Fill in the details for a free solar site audit.
             </p>
